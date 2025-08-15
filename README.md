@@ -1,1 +1,3 @@
-# -OIBSIP_domain_task2
+This firewall configuration is active and uses a secure, default-deny approach for incoming traffic, while allowing all outgoing connections. Logging is set to low, and routed traffic is disabled. New network profiles are skipped, meaning rules aren't automatically applied to them.
+
+Specific rules allow SSH (port 22) and HTTPS (port 443) access, while blocking insecure HTTP (port 80) for both IPv4 and IPv6. This setup ensures secure remote access and encrypted web traffic, while reducing the attack surface by blocking unencrypted communication. Overall, it's a cautious and security-focused configuration.
